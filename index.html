@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TensorPass Support Assistant</title>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+      defer>
+    </script>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px 16px;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f4f6fb;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 30px auto;
+            background: white;
+            padding: 24px;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+        }
+
+        h1 {
+            color: #245ce5;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>AI Support Assistant</h1>
+
+        <p>
+            Welcome! Ask us about orders, payments,
+            account access or technical problems.
+        </p>
+
+        <aiconnect-chat
+            variant="inline"
+            system="You are a friendly customer support assistant. Help customers with orders, payments, account access and technical issues. Never invent order information. If you cannot resolve an issue, recommend contacting human support.">
+        </aiconnect-chat>
+    </div>
+</body>
+</html>
